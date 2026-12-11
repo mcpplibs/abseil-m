@@ -1,3 +1,5 @@
+> **This repository has moved.** It is maintained in [mcpplibs/mwrap](https://github.com/mcpplibs/mwrap/tree/main/modules/abseil) as the `abseil` feature (`import mcpplibs.mwrap.abseil;`). This repository and its published packages stay as they are and get no new releases.
+
 # abseil
 
 > Abseil, Google's C++ common libraries (LTS 20250512.1): strings, containers, hashing, status, time, synchronization, logging, flags and random, through C++23 modules.
