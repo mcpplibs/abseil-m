@@ -1,3 +1,5 @@
+> **本仓库已迁移。**它现在在 [mcpplibs/mwrap](https://github.com/mcpplibs/mwrap/tree/main/modules/abseil) 中作为 `abseil` feature 统一维护（`import mcpplibs.mwrap.abseil;`）。本仓库和已发布的包保持原样，不再发布新版本。
+
 # abseil
 
 > Abseil（Google 的 C++ 通用库，LTS 20250512.1：字符串、容器、哈希、状态、时间、同步、日志、命令行标志与随机数）的 C++23 模块封装。
